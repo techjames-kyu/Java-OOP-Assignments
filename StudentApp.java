@@ -1,0 +1,41 @@
+import java.util.Scanner;
+
+class StudentRecord {
+    String studentID;
+    String name;
+    String course;
+
+    public StudentRecord(String studentID, String name, String course) {
+        this.studentID = studentID;
+        this.name = name;
+        this.course = course;
+    }
+
+    public void displayInfo() {
+        System.out.println("Student ID: " + studentID);
+        System.out.println("Name: " + name);
+        System.out.println("Course: " + course);
+    }
+}
+
+public class StudentApp {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter Student ID: ");
+        String studentID = scanner.nextLine();
+
+        System.out.print("Enter Student Name: ");
+        String name = scanner.nextLine();
+
+        System.out.print("Enter Course: ");
+        String course = scanner.nextLine();
+
+        StudentRecord student = new StudentRecord(studentID, name, course);
+
+        System.out.println("\nStudent Details:");
+        student.displayInfo();
+
+        scanner.close();
+    }
+}
